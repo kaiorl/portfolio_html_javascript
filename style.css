@@ -1,0 +1,32 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: Arial, sans-serif; background: #f2f2f2; color: #333; }
+[hidden] { display: none !important; }
+.login-area { min-height: 100vh; display: flex; align-items: center; justify-content: center; padding: 20px; }
+.login-box, .intro, .formulario, .atividade { background: white; border: 1px solid #ddd; border-radius: 7px; padding: 24px; }
+.login-box { width: 100%; max-width: 360px; }
+.login-box h1, .login-box p { text-align: center; }
+.login-box p, small { color: #777; }
+label { display: block; margin: 14px 0 6px; }
+input, textarea { width: 100%; padding: 10px; border: 1px solid #bbb; border-radius: 4px; font: inherit; }
+button { border: 0; border-radius: 4px; padding: 10px 15px; background: #4779a8; color: white; cursor: pointer; font-size: 15px; }
+button:hover { background: #345f88; }
+.login-box button { width: 100%; margin: 18px 0 12px; }
+.topo { background: white; border-bottom: 1px solid #ddd; padding: 16px 6%; display: flex; justify-content: space-between; align-items: center; gap: 12px; }
+.topo h1 { margin: 0; font-size: 24px; }
+.container { max-width: 900px; margin: 32px auto; padding: 0 20px; }
+.intro { margin-bottom: 24px; }
+.bimestres { display: grid; grid-template-columns: repeat(2, 1fr); gap: 15px; }
+.cartao { text-align: left; background: white; color: #333; border: 1px solid #ddd; padding: 24px; }
+.cartao:hover { background: #eaf1f7; }
+.cartao b, .cartao span { display: block; }
+.cartao b { font-size: 20px; margin-bottom: 8px; }
+.cartao span { color: #777; font-size: 13px; }
+.formulario { margin: 20px 0; }
+.formulario button { margin-top: 16px; }
+.botao-claro { background: #e5e5e5; color: #333; }
+.botao-claro:hover { background: #d5d5d5; }
+.atividade { margin: 12px 0; }
+.atividade h4 { margin-top: 0; }
+.acoes { display: flex; gap: 10px; margin-top: 12px; }
+.acoes button { font-size: 13px; }
+@media(max-width:550px) { .bimestres { grid-template-columns: 1fr; } .topo { align-items: flex-start; flex-direction: column; } }

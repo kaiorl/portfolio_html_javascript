@@ -1,0 +1,13 @@
+PORTFÓLIO SIMPLES - SEM INSTALAR SERVIDOR
+
+1. Extraia esta pasta em qualquer lugar.
+2. Abra o arquivo index.html com dois cliques.
+3. Entre com usuário: aluno
+   Senha: 123456
+4. Adicione, edite e exclua atividades nos quatro bimestres.
+
+IMPORTANTE:
+Esta versão salva as atividades no armazenamento local do navegador (localStorage).
+Ela NÃO grava no MySQL. Para conectar um site a um banco MySQL real é necessário
+um servidor/backend (por exemplo PHP, Node.js ou outro serviço). O login desta
+versão é apenas demonstrativo e não é seguro para publicar na internet.

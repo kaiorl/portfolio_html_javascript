@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Meu Portfólio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <section id="login" class="login-area">
+    <form id="formLogin" class="login-box">
+      <h1>Meu Portfólio</h1>
+      <p>Entre para ver suas atividades.</p>
+      <label for="usuario">Usuário</label>
+      <input id="usuario" required placeholder="Digite seu usuário">
+      <label for="senha">Senha</label>
+      <input id="senha" type="password" required placeholder="Digite sua senha">
+      <button type="submit">Entrar</button>
+      <small>Demo: usuário <b>aluno</b> e senha <b>123456</b></small>
+    </form>
+  </section>
+
+  <main id="app" hidden>
+    <header class="topo">
+      <h1>Meu Portfólio</h1>
+      <div>Olá, aluno! <button id="sair" class="botao-claro">Sair</button></div>
+    </header>
+    <section id="inicio" class="container">
+      <div class="intro">
+        <h2>Bem-vindo ao meu portfólio!</h2>
+        <p>Aqui estão algumas atividades que fiz durante o ano.</p>
+      </div>
+      <h2>Meus bimestres</h2>
+      <div class="bimestres">
+        <button class="cartao" data-bimestre="1"><b>Bimestre 1</b><span>Clique para ver e editar</span></button>
+        <button class="cartao" data-bimestre="2"><b>Bimestre 2</b><span>Clique para ver e editar</span></button>
+        <button class="cartao" data-bimestre="3"><b>Bimestre 3</b><span>Clique para ver e editar</span></button>
+        <button class="cartao" data-bimestre="4"><b>Bimestre 4</b><span>Clique para ver e editar</span></button>
+      </div>
+    </section>
+
+    <section id="paginaBimestre" class="container" hidden>
+      <button id="voltar" class="botao-claro">← Voltar</button>
+      <h2 id="tituloBimestre">Bimestre 1</h2>
+      <form id="formAtividade" class="formulario">
+        <h3 id="tituloFormulario">Adicionar atividade</h3>
+        <label for="tituloAtividade">Nome da atividade</label>
+        <input id="tituloAtividade" maxlength="120" required>
+        <label for="descricaoAtividade">Descrição</label>
+        <textarea id="descricaoAtividade" rows="4" required></textarea>
+        <button type="submit">Salvar atividade</button>
+        <button type="button" id="cancelarEdicao" class="botao-claro" hidden>Cancelar</button>
+      </form>
+      <h3>Atividades deste bimestre</h3>
+      <div id="listaAtividades"></div>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
